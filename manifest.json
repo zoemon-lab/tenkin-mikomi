@@ -1,0 +1,27 @@
+{
+  "name": "テンキンミコミ｜児童生徒数の見通し",
+  "short_name": "テンキンミコミ",
+  "description": "転勤の多い学校のための、児童生徒数の見通しを立てる道具です。学年ごとの人数、転出・転入の予定と確からしさ、新1年生の見込みから、月ごと・来年度の人数を「少なめ・見込み・多め」の幅で計算します。学級が増える・減る境目まであと何人か、教室・教科",
+  "id": "/tenkin-mikomi/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#1d4ed8",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
